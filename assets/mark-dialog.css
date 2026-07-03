@@ -1,0 +1,267 @@
+/* ========================================
+   下回 shared mark form dialog
+   Mono notes theme, used by popup and content script.
+   ======================================== */
+
+.m4l-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.94);
+  font-family: "Source Han Sans SC", "Noto Sans CJK SC", "IBM Plex Sans", "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.m4l-dialog {
+  width: 100%;
+  max-width: 372px;
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 16px;
+  border: 1px solid #d8d8d8;
+  color: #111111;
+  background: #ffffff;
+  box-sizing: border-box;
+  font-size: 12px;
+}
+
+.m4l-dialog *,
+.m4l-dialog *::before,
+.m4l-dialog *::after {
+  box-sizing: border-box;
+}
+
+.m4l-dialog-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.m4l-dialog-title strong {
+  color: #111111;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.m4l-dialog-subtitle {
+  display: block;
+  margin-top: 4px;
+  color: #666666;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.m4l-dialog-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  background: transparent;
+  flex-shrink: 0;
+  color: #666666;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.m4l-dialog-close:hover {
+  color: #cc2b1d;
+}
+
+.m4l-source {
+  margin-bottom: 12px;
+  padding: 8px;
+  border: 1px solid #eeeeee;
+  color: #666666;
+  background: #fafafa;
+  font-size: 12px;
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.m4l-field,
+.m4l-tags-wrapper {
+  margin-bottom: 12px;
+}
+
+.m4l-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #666666;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.m4l-input,
+.m4l-textarea,
+.m4l-select {
+  width: 100%;
+  border: 1px solid #d8d8d8;
+  outline: none;
+  color: #111111;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.m4l-input,
+.m4l-select {
+  height: 30px;
+  padding: 0 8px;
+}
+
+.m4l-textarea {
+  min-height: 72px;
+  padding: 8px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.m4l-input:focus,
+.m4l-textarea:focus,
+.m4l-select:focus {
+  border-color: #111111;
+}
+
+.m4l-input-error {
+  border-color: #cc2b1d;
+}
+
+.m4l-tags-container {
+  position: relative;
+  display: flex;
+  min-height: 32px;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid #d8d8d8;
+  background: #ffffff;
+  cursor: text;
+}
+
+.m4l-tag-chip {
+  display: inline-flex;
+  max-width: 160px;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+  overflow: hidden;
+  color: #666666;
+  font-size: 11px;
+  line-height: 20px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.m4l-tag-chip::before {
+  content: "#";
+}
+
+.m4l-tag-chip button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: #666666;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1;
+}
+
+.m4l-tag-chip button:hover {
+  color: #cc2b1d;
+}
+
+.m4l-tag-input {
+  min-width: 112px;
+  flex: 1;
+  padding: 0;
+  border: 0;
+  outline: none;
+  color: #111111;
+  background: transparent;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.m4l-tag-suggest {
+  position: absolute;
+  top: calc(100% + 1px);
+  right: -1px;
+  left: -1px;
+  z-index: 10;
+  display: none;
+  max-height: 160px;
+  overflow-y: auto;
+  border: 1px solid #d8d8d8;
+  background: #ffffff;
+}
+
+.m4l-suggest-item {
+  padding: 7px 8px;
+  color: #111111;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.m4l-suggest-item:hover,
+.m4l-suggest-item--active {
+  color: #cc2b1d;
+  background: #fafafa;
+}
+
+.m4l-suggest-more {
+  padding: 5px 8px;
+  color: #666666;
+  font-size: 11px;
+}
+
+.m4l-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.m4l-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 26px;
+  border: 0;
+  background: transparent;
+  color: #111111;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 26px;
+}
+
+.m4l-btn:hover:not(:disabled) {
+  color: #cc2b1d;
+}
+
+.m4l-btn:disabled {
+  color: #9a9a9a;
+  cursor: not-allowed;
+}
+
+.m4l-btn-primary {
+  color: #cc2b1d;
+}
+
+.m4l-btn-secondary {
+  color: #111111;
+}

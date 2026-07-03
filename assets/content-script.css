@@ -1,0 +1,53 @@
+@import './mark-dialog.css';
+
+/* ========================================
+   下回 — Content Script styles
+   ======================================== */
+
+.m4l-toast {
+  position: fixed;
+  right: 20px;
+  top: 20px;
+  z-index: 2147483647;
+  min-width: 180px;
+  padding: 10px 12px;
+  border: 1px solid #d8d8d8;
+  border-left: 3px solid #cc2b1d;
+  color: #111111;
+  background: #ffffff;
+  font-family: "Source Han Sans SC", "Noto Sans CJK SC", "IBM Plex Sans", "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 12px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-8px);
+  transition: transform 0.16s ease, opacity 0.16s ease;
+}
+
+.m4l-toast--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.m4l-float-btn {
+  position: fixed;
+  z-index: 2147483646;
+  display: flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid #111111;
+  color: #111111;
+  background: #ffffff;
+  cursor: pointer;
+  font-family: "Geist Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1;
+  pointer-events: auto;
+}
+
+.m4l-float-btn:hover {
+  color: #cc2b1d;
+  border-color: #cc2b1d;
+}
